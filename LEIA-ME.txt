@@ -1,0 +1,26 @@
+CELULAR VIRTUAL ANDROID
+Créditos do projeto original: JCSUSHYJC
+
+COMO INSTALAR
+1. Extraia todos os ficheiros do projeto para uma pasta.
+2. Clique duas vezes em INSTALAR.cmd.
+3. Aguarde o download e a criação do celular. A primeira inicialização pode demorar.
+4. Depois, use o atalho "Abrir celular Android" na Área de Trabalho.
+
+Também pode usar ABRIR CELULAR.cmd após a instalação.
+É necessário Windows x64, internet e pelo menos 12 GB livres no destino.
+A virtualização do processador ajuda a executar o emulador com rapidez.
+
+O instalador aceita automaticamente as licenças do SDK Android ao executar.
+Leia os termos em https://developer.android.com/studio/terms antes de instalar.
+Os pacotes são baixados dos servidores oficiais do Google. O Java pode ser
+baixado do Adoptium se não houver uma versão compatível instalada.
+
+Se houver falha, consulte a mensagem exibida e os logs em %TEMP%.
+Para os logs de abertura, consulte %USERPROFILE%\CelularVirtual\logs.
+Pode executar INSTALAR.cmd novamente. O instalador reutiliza o que já existe.
+
+Os dados do emulador ficam em %USERPROFILE%\CelularVirtual.
+Antes de apagar essa pasta, guarde os dados do Android que deseja manter.
+
+Para publicar o código no GitHub, consulte docs/PUBLICAR-NO-GITHUB.md.
