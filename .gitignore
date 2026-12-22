@@ -1,0 +1,14 @@
+# Componentes descarregados e dados locais
+AndroidSdk/
+AndroidAvd/
+Java/
+Downloads/
+logs/
+*.avd/
+*.log
+*.partial
+*.zip
+*.bak
+*.incompleto-*
+.celular-extract-*/
+_java_temp-*/
